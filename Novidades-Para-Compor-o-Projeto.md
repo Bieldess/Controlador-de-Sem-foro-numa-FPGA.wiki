@@ -1,1 +1,1 @@
-Escreva aqui curiosidades e novidades que julguem interessante  
+Escreva aqui curiosidades e novidades que julguem interessante.

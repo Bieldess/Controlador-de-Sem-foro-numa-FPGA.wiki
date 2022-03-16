@@ -1,1 +1,1 @@
-Welcome to the Controlador-de-Sem-foro-numa-FPGA wiki!
+Escreva aqui curiosidades e novidades que julguem interessante  
